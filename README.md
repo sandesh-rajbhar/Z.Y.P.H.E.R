@@ -1,4 +1,4 @@
-# Z.E.P.H.Y.R. — Advanced Tactical Assistant
+# Z.Y.P.H.E.R. — Advanced Tactical Assistant
 
 > **"Zenith Electronic Personal Hybrid and Yielding Responder"**
 
